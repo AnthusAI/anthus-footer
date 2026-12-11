@@ -10,7 +10,7 @@ import AnthusFooter, {
   getPlatformLinks,
 } from '../src/index.js';
 
-const retiredOrHeldBackLabels = ['Plexus', 'Primus', 'Korporus', 'Babulus', 'Caducus', 'Virtuus', 'Discord'];
+const retiredOrHeldBackLabels = ['Plexus', 'Auritus', 'Primus', 'Korporus', 'Caducus', 'Virtuus', 'Discord'];
 
 test('every site sends the contact link to the one shared contact URL', () => {
   const contactLink = defaultCommunityLinks.find(link => link.label === 'Contact us');
@@ -27,7 +27,7 @@ test('the Products group lists exactly the four featured products', () => {
   const productsGroup = getFooterLinkGroups().find(group => group.id === 'products');
   assert.deepEqual(
     productsGroup.links.map(link => link.label),
-    ['Cyclotron', 'Chatticus', 'Papyrus', 'Auritus'],
+    ['Cyclotron', 'Chatticus', 'Papyrus', 'Babulus'],
   );
 });
 
